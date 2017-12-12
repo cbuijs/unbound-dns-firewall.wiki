@@ -5,13 +5,13 @@ Install and configure:
     - Note: If left empty it will respond with "REFUSED" instead of the redirected IP.
 - Change unbound.conf as follows:
 
-server:
+  server:
 
     chroot: ""
 
     module-config: "python validator iterator"
 
-python:
+  python:
 
     python-script: "/unbound/directory/dns-firewall.py"
 
