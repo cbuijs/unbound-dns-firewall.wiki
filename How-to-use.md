@@ -9,15 +9,15 @@ Note: IP's will only be checked against responses. Also, IPv6 addresses in fully
 out, no shortcuts, all nibbles padded with zeroes and lower-case.
 (example: 2001:cafe:0002:0bad:ba1d:babe:0123:beef).
 
-For every query sent to unbound, the extension checks if the name is in the
-lists and matches. If it is in the whitelist, processing continues
+For every query sent and response received to unbound, the extension checks if name/ip is
+in the lists and matches. If it is in the whitelist, processing continues
 as usual (i.e. unbound will resolve it). If it is in the blacklist, unbound
-stops resolution and returns the IP address configured in intercept_address,
-or REFUSED reply if left empty.
+stops resolution and returns the IP address configured in intercept_address (or
+REFUSED if left empty).
 
 Note: The whitelist has precedence over blacklist.
 
-The whitelist and blacklist domain matching is done with every requested domain
+The whitelist and blacklist domain/ip matching is done with every requested domain
 and includes it subdomains.
 
 The regex versions will match whatever is defined. It will match sequentially
