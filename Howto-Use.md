@@ -1,5 +1,3 @@
-DNS filtering extension for the unbound DNS resolver.
-
 At start, it reads the following files:
 
 - domain.blacklist  : contains a domain or IP per line to block.
@@ -25,18 +23,3 @@ and includes it subdomains.
 The regex versions will match whatever is defined. It will match sequentially
 and stops processing after the first hit.
 
-Install and configure:
-
-- Copy dns-firewall.py to unbound directory.
-- If needed, change "intercept_address".
-- Change unbound.conf as follows:
-
-  server:
-    chroot: ""
-    module-config: "python validator iterator"
-
-  python:
-    python-script: "/unbound/directory/dns-firewall.py"
-
-- Create the above lists as desired (filenames can be modified).
-- Restart unbound.
