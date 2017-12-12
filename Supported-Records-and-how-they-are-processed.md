@@ -1,6 +1,7 @@
 Queries:
 * All record-types.
 * Matching is done against the **NAME** field (query name).
+* Returns redirected address (if used) for A, CNAME (pointing to fabricated A record) and ANY. REFUSED for any other type.
 
 Responses:
 * Record-types: A, AAAA, CNAME, MX, NS, PTR and SRV records
