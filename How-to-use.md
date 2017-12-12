@@ -1,4 +1,4 @@
-At start, it reads the following files:
+At start, it reads the following files (included in this repo, updated every 24 hours):
 
 - domain.blacklist  : contains a domain or IP per line to block.
 - regex.blacklist   : contains a regex per line to match a domain or IP to block.
