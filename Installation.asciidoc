@@ -1,7 +1,7 @@
 Install and configure:
 
 - Copy dns-firewall.py to unbound directory.
-- If needed, change "**intercept_address**" in dns-firewall.py.
+- If needed, change "intercept_address" in dns-firewall.py.
     - Note: If left empty it will respond with "REFUSED" instead of the redirected IP.
 - Change unbound.conf as follows:
 
