@@ -7,13 +7,13 @@ Install and configure:
 
 server:
 
-chroot: ""
+    chroot: ""
 
-module-config: "python validator iterator"
+    module-config: "python validator iterator"
 
 python:
 
-python-script: "/unbound/directory/dns-firewall.py"
+    python-script: "/unbound/directory/dns-firewall.py"
 
 - Create the black/whitelists as desired (filenames can be modified).
 - Restart unbound.
