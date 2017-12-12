@@ -19,4 +19,4 @@ BIND RPZ:
 * IP CIDR/Ranges supported
 * No regexp
 * No extra tools/scripts/etc needed (could be a con as well)
-* No real public lists availble in RPZ (most of them paid/subscribe)
+* No real public lists available in RPZ (most of them paid/subscribe)
