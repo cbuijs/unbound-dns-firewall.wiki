@@ -1,6 +1,6 @@
 Lists are processed in the order of "Whitelist" first, and when not matched, blacklists are checked. When whitelisted it always go "passthru". E.g. you cannot blacklist a whitelisted entry.
 
-There are four lists (text-files) to consider (this repo provides them, see disclaimer. They are updated at least once per 24 hours):
+There are four lists (text-files) to consider (this repo provides them, see <a href="https://github.com/cbuijs/unbound-dns-firewall/wiki/6:-Disclaimer!">disclaimer</a>. They are updated at least once per 24 hours):
 
 * Domain/IP Blacklist (default: `/etc/unbound/domain.blacklist`)
 * Domain/IP Whitelist (default: `/etc/unbound/domain.whitelist`)
