@@ -1,7 +1,8 @@
 Queries:
 * All record-types.
 * Matching is done against the **NAME** field (query name).
-* Returns redirected address (if used) for A, CNAME (pointing to fabricated A record) and ANY. REFUSED for any other type.
+* Returns redirected address (if used) for A, CNAME, PTR and ANY. REFUSED for any other type.
+    * For CNAME and PTR records a CNAME is fabricated (dns-firewall.redirected), pointing to a fabricated A record (with redirected address).
 
 Responses:
 * Record-types: A, AAAA, CNAME, MX, NS, PTR and SRV records
