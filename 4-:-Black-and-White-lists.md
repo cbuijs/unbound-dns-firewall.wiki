@@ -9,13 +9,13 @@ There are four lists to consider (this repo provides them, and are updated at le
 
 Note: For all lists use one entry (Domain, IP or Regex) per line. Examples:
 
-    A whole subnet: `10.1.1.0/22`
+    A whole subnet: 10.1.1.0/22
 
-    An IP: `192.168.1.1`
+    An IP: 192.168.1.1
 
-    A Domain (and all its sub-domains): `bad.company.com`
+    A Domain (and all its sub-domains): bad.company.com
 
-    A Regex: `^(ad|banner)[s]*\.`
+    A Regex: ^(ad|banner)[s]*\.
 
 
 Note: Subnet/IP's are only checked in RESPONSES (more processing, can be switched off by setting "`checkresponses`" to False).
