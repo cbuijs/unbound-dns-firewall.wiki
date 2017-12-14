@@ -10,8 +10,12 @@ There are four lists to consider (this repo provides them, and are updated at le
 Note: For all lists use one entry (Domain, IP or Regex) per line. Examples:
 
 A subnet: 10.1.1.0/22
+
 An IP: 192.168.1.1
+
 A Domain: bad.company.com
+
 A Regex: ^(ad|banner)[s]*\.
+
 
 IP's are only checked in responses. In the Black/Whitelists the notation is CIDR format. Like 10.1.2.0/25, single IP addresses can omit the /32 or /128.
