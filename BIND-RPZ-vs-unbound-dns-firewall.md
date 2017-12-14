@@ -3,7 +3,7 @@ This is not a bake-off, just trying to sketch a versus based on usability and re
 unbound-dns-firewall:
 * Used Unbound, one of the best DNS engines out there.
 * Fast, small memory footprint, did I say fast?
-* Lists simpler to maintain
+* Lists simpler to maintain (and provided in this repo)
 * Load-times blazing fast, even if lists contain huge amounts of entries
 * Better, more understandable logging
 * Easier to modify (python script/module)
