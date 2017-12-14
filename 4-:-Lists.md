@@ -18,4 +18,4 @@ A Domain: bad.company.com
 A Regex: ^(ad|banner)[s]*\.
 
 
-IP's are only checked in responses. In the Black/Whitelists the notation is CIDR format. Like 10.1.2.0/25, single IP addresses can omit the /32 or /128.
+IP's are only checked in RESPONSES (more processing, can be switched off by setting "checkresponses to False). In the Black/Whitelists the notation is CIDR format. Like 10.1.2.0/25, single IP addresses can omit the /32 or /128.
