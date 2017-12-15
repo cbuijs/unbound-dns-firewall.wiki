@@ -18,7 +18,7 @@ REFUSED if left empty).
 **Note**: The whitelist has precedence over blacklist (you cannot blacklist a whitelisted entry).
 
 The whitelist and blacklist domain/ip matching is done with every requested domain
-and includes it subdomains.
+and includes it subdomains (so "`doubleclick.net`" will block that domain and all it's subs).
 
 The regex versions will match whatever is defined. It will match sequentially
 and stops processing after the first hit.
