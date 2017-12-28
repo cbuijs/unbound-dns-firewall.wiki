@@ -1,7 +1,7 @@
 This is not a bake-off, just trying to sketch a versus based on usability and requirements.
 
 unbound-dns-firewall:
-* Used Unbound, one of the best DNS engines out there.
+* Uses Unbound, one of the best DNS engines out there.
 * Fast, small memory footprint, did I say fast?
 * Lists simpler to maintain (and provided in this repo)
 * Load-times blazing fast, even if lists contain huge amounts of entries
@@ -9,6 +9,7 @@ unbound-dns-firewall:
 * Easier to modify (python script/module)
 * Use regexp if needed (can complicate)
 * Lot of public lists on github/etc usable
+* Python, just cool.
 
 BIND RPZ:
 * RPZ Zones can be transfered using standard DNS AXFR/IXFR
