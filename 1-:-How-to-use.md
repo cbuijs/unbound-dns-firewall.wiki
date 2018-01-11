@@ -1,14 +1,7 @@
 At start, it reads the following files (included in this repo, updated every 24 hours):
 
 **NEEDS TO BE UPDATED, THIS IS OUTDATED**
-- domain.blacklist  : contains a domain or IP per line to block.
-- regex.blacklist   : contains a regex per line to match a domain or IP to block.
-- domain.whitelist  : contains a domain or IP per line to pass through.
-- regex.whitelist   : contains a regex per line to match a domain or IP to pass through.
-
-Note: IP's will only be checked against responses. Also, IPv6 addresses need to be fully written
-out, no shortcuts, all nibbles padded with zeroes and lower-case.
-(example: 2001:cafe:0002:0bad:ba1d:babe:0123:beef).
+See <a href="https://github.com/cbuijs/unbound-dns-firewall/wiki/4-:-Black-and-White-lists">Black/Whitelist</a>.
 
 For every query sent and response received to unbound, the extension checks if name/ip is
 in the lists and matches. If it is in the whitelist, processing continues
