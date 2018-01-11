@@ -1,5 +1,6 @@
 At start, it reads the following files (included in this repo, updated every 24 hours):
 
+**NEEDS TO BE UPDATED, THIS IS OUTDATED**
 - domain.blacklist  : contains a domain or IP per line to block.
 - regex.blacklist   : contains a regex per line to match a domain or IP to block.
 - domain.whitelist  : contains a domain or IP per line to pass through.
