@@ -1,4 +1,4 @@
-* <a href="http://unbound.net/">UNBOUND</a> V1.6.x or newer compiled with "--with-pythonmodule" (tested with 1.6.7)
+* <a href="http://unbound.net/">**UNBOUND**</a> V1.6.x or newer compiled with "--with-pythonmodule" (tested with 1.6.7)
 * Python 2.7 or newer (tested with 2.7.13)
 * Python <a href="https://pypi.python.org/pypi/regex">**regex**</a> module (`pip install regex`)
     * Tested/Works with version 2017.12.12.
