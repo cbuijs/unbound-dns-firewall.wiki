@@ -3,6 +3,7 @@ This is not a bake-off, just trying to sketch a versus based on usability and re
 **unbound-dns-firewall:**
 * Uses Unbound, one of the best DNS engines out there.
 * Fast, small memory footprint, did I say fast?
+* Processes queries before they go out, so no unwanted DNS traffic
 * Lists simpler to maintain (and provided in this repo)
 * Load-times blazing fast, even if lists contain huge amounts of entries
 * Better, more understandable logging
