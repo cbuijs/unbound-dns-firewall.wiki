@@ -13,4 +13,4 @@
     * Tested/Works with version 1.1.4.
     * Make sure the `sys.path.append` line points to the `lib` directory where expiringdict can be found.
 
-**Note:** Everything tested/works on Debian version 9.3 (Stretch).
+**Note:** Everything tested/works on <a href="https://www.debian.org">Debian</a> version 9.3 (Stretch).
