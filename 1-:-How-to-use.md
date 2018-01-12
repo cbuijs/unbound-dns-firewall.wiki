@@ -1,7 +1,7 @@
 At start, it reads the following files (included in this repo, updated every 24 hours):
 
 **NEEDS TO BE UPDATED, THIS IS OUTDATED**
-See <a href="https://github.com/cbuijs/unbound-dns-firewall/wiki/4-:-Black-and-White-lists">Black/Whitelist</a> section.
+See <a href="https://github.com/cbuijs/unbound-dns-firewall/wiki/4-:-Black-and-White-lists">Black/Whitelist</a> section and the <a href="https://github.com/cbuijs/unbound-dns-firewall/blob/master/dns-firewall.py">source-code</a> comments for more info.
 
 For every query sent and response received to unbound, the extension checks if name/ip is
 in the lists and matches. If it is in the whitelist, processing continues
