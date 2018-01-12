@@ -11,5 +11,5 @@
 * Responses are only processed if NOT catched already in the query process.
 * Exact same process as for Queries (but then for answers), but also includes matching of IP-Address answers.
     * Returns redirected/fabricated/generated responses as in the query process.
-* Matching is done against the **DATA** field (target name). It will only use the IP-addresses or Domain-name and skips any other values (as in MX, SOA and SRV records).
+* Matching is done against the **DATA** field (target name). It will only use the IP-address or Domain-name and skips any other values (as in MX, SOA and SRV records).
 * All other record-types are ignored and not processed (e.g. normal DNS resolution process will happen). Normally these are (or can be) catched during the query process if needed.
