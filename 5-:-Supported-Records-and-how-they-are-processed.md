@@ -1,5 +1,5 @@
 **QUERIES:**
-* All record-types.
+* All record-types are checked against the quer-name (QNAME).
 * Matching is done against the **NAME** field (query name).
 * Returns redirected address (if used) for A, CNAME, MX, NS, PTR, SRV and ANY.
     * AAAA is not supported for redirection yet, will result in a REFUSED when matched against blacklist.
