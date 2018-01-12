@@ -1,7 +1,7 @@
 **QUERIES:**
 * All record-types are checked against the quer-name (QNAME).
 * Matching is done against the **NAME** field (query name).
-* Returns redirected address (if used) for A, CNAME, MX, NS, PTR, SRV and ANY.
+* Returns redirected address (if used/configured) for A, CNAME, MX, NS, PTR, SRV and ANY.
     * AAAA is not supported for redirection yet, will result in a REFUSED when matched against blacklist.
     * For CNAME, MX, NS, PTR and SRV returns a canonical name which is fabricated/generated (dns-firewall.redirected), pointing to a fabricated/generated A record (with redirected address).
     * returns REFUSED for any other type not supported when matching blacklist.
