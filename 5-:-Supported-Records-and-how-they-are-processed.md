@@ -2,8 +2,9 @@ Queries:
 * All record-types.
 * Matching is done against the **NAME** field (query name).
 * Returns redirected address (if used) for A, CNAME, MX, NS, PTR, SRV and ANY.
-    * For CNAME, MX, NS, PTR and SRV records a canonical name is fabricated/generated (dns-firewall.redirected), pointing to a fabricated/generated A record (with redirected address).
-    * returns REFUSED for any other type when matching blacklist.
+    * AAAA is not supported for redirection yet, will result in a REFUSED when matched against blacklist.
+    * For CNAME, MX, NS, PTR and SRV returns a canonical name which is fabricated/generated (dns-firewall.redirected), pointing to a fabricated/generated A record (with redirected address).
+    * returns REFUSED for any other type not supported when matching blacklist.
 * If TXT record, it will return "BLOCKED BY DNS-FIREWALL" as response if matched to blacklist.
 
 Responses:
