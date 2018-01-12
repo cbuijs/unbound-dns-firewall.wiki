@@ -8,6 +8,7 @@
 * If TXT record, it will return "BLOCKED BY DNS-FIREWALL" as response if matched to blacklist.
 
 **RESPONSES:**
+* Responses are only processed if NOT catched already in the query process.
 * Same process as for Queries, but also includes matching of IP-Addresses in responses coming back.
     * Returns redirected/fabricated/generated responses as in the query process.
 * Matching is done against the **DATA** field (target name). It will only use the IP-addresses or Domain-name and skips any other values (as in MX, SOA and SRV records).
