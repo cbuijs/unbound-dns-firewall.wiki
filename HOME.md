@@ -1,3 +1,6 @@
+# **THIS NEEDS TO BE UPDATED!**
+### Wiki if way behind, I will do a major update soon.
+<hr>
 Welcome to the unbound-dns-firewall wiki!
 
 All of this began when I started to search for an alternative for using <a href="https://unbound.net/">UNBOUND's</a> <a href="https://unbound.net/documentation/unbound.conf.html">"local-zone/data"</a> to block unwanted domains, which doesn't scale very well with large lists and trashes memory/CPU.
