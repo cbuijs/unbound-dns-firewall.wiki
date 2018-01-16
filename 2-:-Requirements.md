@@ -5,9 +5,8 @@
     * Tested/Works with version 2018.01.10.
     * Make sure the `sys.path.append` line points to the `lib` directory where regex can be found.
     * Note: Alternatively you could use standard `re` instead, but is slower and has backtrack issues.
-* Python <a href="https://pypi.python.org/pypi/pysubnettree">**pysubnettree**</a> module (`pip install pysubnettree`).
-    * Tested/Works with version <a href="https://www.bro.org/downloads/pysubnettree-0.27.tar.gz">0.27</a>.
-        * **Note:** PIP maybe will install older versions, download the <a href="https://www.bro.org/downloads/pysubnettree-0.27.tar.gz">tarball</a>, untar and use pip install locally.
+* Python <a href="https://github.com/jsommers/pytricia">**pytricia**</a> module (`pip install pytricia`).
+    * Tested/Works with version 1.0.0</a>.
     * Make sure the `sys.path.append` line points to the `lib` directory where pysubnettree can be found.
 * Python <a href="https://pypi.python.org/pypi/expiringdict">**expiringdict**</a> module (`pip install expiringdict`).
     * Tested/Works with version 1.1.4.
