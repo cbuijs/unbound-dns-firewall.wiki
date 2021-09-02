@@ -1,5 +1,5 @@
 # **THIS NEEDS TO BE UPDATED!**
-### Wiki is way behind, I will do a major update soon.
+### Wiki is way behind, I will do a major update soon/never. (ABANDONED).
 <hr>
 Welcome to the unbound-dns-firewall wiki!
 
